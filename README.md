@@ -74,7 +74,7 @@ Note to non-Windows users: the filenames of the generated text files are Windows
 **If You've already downloaded nyaa torrents in qBittorrent and would like to scrape their pages to their respective folders:**
 1. Select the torrents whose pages you want to scrape (Ctrl or Shift + Select the torrent in qBittorrent)
 2. Copy their infohashes and paste it into a text file named infohash.txt located in the same directory as the script
-3. Run 'python PATH/TO/SCRIPT/src/main.py --torrent-dir "PATH/TO/DOWNLOADED_TORRENTS" --infohash'
+3. Run `python PATH/TO/SCRIPT/src/main.py --torrent-dir "PATH/TO/DOWNLOADED_TORRENTS" --infohash`
 
 ## :memo: Update Considerations:
 - Add table parsing for cached animetosho pages like it exists for nyaa pages
